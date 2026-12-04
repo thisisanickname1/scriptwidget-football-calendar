@@ -1,0 +1,22 @@
+{
+  "entry": "main.jsx",
+  "formatVersion": 2,
+  "id": "com.thisisanickname1.football.psg.crestcheck",
+  "name": "Football PSG 0.1.5",
+  "networkDomains": [
+    "site.api.espn.com",
+    "a.espncdn.com"
+  ],
+  "permissions": [
+    "network",
+    "storage"
+  ],
+  "plugins": [],
+  "runtimeVersion": "1.0",
+  "supportedFamilies": [
+    "systemSmall",
+    "systemMedium",
+    "systemLarge"
+  ],
+  "version": "0.1.5"
+}
